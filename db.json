@@ -1,0 +1,2268 @@
+{
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Bánh Mì (Vietnamese Baguette)",
+      "image": "images/banh-mi.png",
+      "category": "Savory Cake",
+      "label": "Hot",
+      "price": "1.50",
+      "featured": true,
+      "description": "A world-famous street food icon, Vietnamese Banh Mi features a crispy crust and soft interior. It is typically filled with liver pate, Vietnamese ham, char siu pork, pickled vegetables, cilantro, and savory sauce—a perfect fusion of French culture and Vietnamese palate."
+    },
+    {
+      "id": 1,
+      "name": "Bánh Xèo (Sizzling Pancake)",
+      "image": "images/banh-xeo.png",
+      "category": "Fried Cake",
+      "label": "Signature",
+      "price": "2.50",
+      "featured": true,
+      "description": "A Central and Southern specialty with a golden-yellow batter made from rice flour and turmeric. Filled with shrimp, pork, and bean sprouts, it is pan-fried until crispy and eaten wrapped in mustard greens and lettuce with sweet-and-sour fish sauce."
+    },
+    {
+      "id": 2,
+      "name": "Bánh Cuốn (Steamed Rice Rolls)",
+      "image": "images/banh-cuon.png",
+      "category": "Steamed Cake",
+      "label": "",
+      "price": "2.00",
+      "featured": false,
+      "description": "An elegant Northern breakfast dish made from thin steamed rice batter sheets rolled with aromatic minced pork and wood ear mushrooms. Served with cinnamon pork sausage, crispy fried shallots, and delicately balanced fish sauce."
+    },
+    {
+      "id": 3,
+      "name": "Bánh Giò (Pyramidal Rice Dumpling)",
+      "image": "images/banh-gio.png",
+      "category": "Steamed Cake",
+      "label": "",
+      "price": "1.50",
+      "featured": false,
+      "description": "Shaped like a small pyramid wrapped in banana leaves, its smooth, melt-in-your-mouth shell is made from plain rice flour and tapioca starch. Filled with peppery stir-fried minced pork and wood ear mushrooms, it is ideal for chilly afternoons."
+    },
+    {
+      "id": 4,
+      "name": "Bánh Tét (Cylindrical Sticky Rice Cake)",
+      "image": "images/banh-tet.png",
+      "category": "Traditional",
+      "label": "",
+      "price": "3.50",
+      "featured": false,
+      "description": "The soul of Tet in Southern and Central Vietnam. Fragrant glutinous rice wraps around rich mung bean paste and pork belly. Tied into a cylinder with banana leaves, it symbolizes unity and wishes for abundance in the new year."
+    },
+    {
+      "id": 5,
+      "name": "Bánh Chưng (Square Sticky Rice Cake)",
+      "image": "images/banh-chung.png",
+      "category": "Traditional",
+      "label": "Must Try",
+      "price": "3.99",
+      "featured": true,
+      "description": "A symbol of the Earth tied to the legend of Prince Lang Lieu. Shaped into a square and wrapped in lush green dong leaves, its blend of golden sticky rice, mung beans, and peppered pork delivers a sacred, savory flavor to every Tet feast."
+    },
+    {
+      "id": 6,
+      "name": "Bánh Bò (Honeycomb Cake)",
+      "image": "images/banh-bo.png",
+      "category": "Sweet Cake",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "A rustic Southern treat known for its signature airy, chewy honeycomb texture. Made from rice flour, yeast, and coconut milk, the aroma of coconut pairs irresistibly with the gentle sweetness of palm sugar."
+    },
+    {
+      "id": 7,
+      "name": "Bánh Da Lợn (Steamed Layer Cake)",
+      "image": "images/banh-da-lon.png",
+      "category": "Sweet Cake",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "Eye-catching, chewy steamed layers stacked together—fragrant green pandan layers alternating with nutty yellow mung bean layers. A beloved Mekong Delta snack prized for its elasticity and mild sweetness."
+    },
+    {
+      "id": 8,
+      "name": "Bánh Flan (Caramel Custard)",
+      "image": "images/banh-flan.png",
+      "category": "Dessert",
+      "label": "",
+      "price": "1.50",
+      "featured": false,
+      "description": "A silky blend of eggs and milk steamed to a jelly-like smoothness. Topped with an amber caramel glaze that adds a subtle bitterness to balance the creamy richness, making it a refreshing chilled dessert."
+    },
+    {
+      "id": 9,
+      "name": "Bánh Su Kem (Cream Puff)",
+      "image": "images/banh-su-kem.png",
+      "category": "Sweet Cake",
+      "label": "",
+      "price": "1.75",
+      "featured": false,
+      "description": "A light, airy choux pastry shell filled with smooth custard cream. Every bite bursts with cool, rich cream, making it a favorite treat among children and young adults."
+    },
+    {
+      "id": 10,
+      "name": "Bánh Bao (Steamed Bun)",
+      "image": "images/banh-bao.png",
+      "category": "Steamed Cake",
+      "label": "",
+      "price": "1.50",
+      "featured": false,
+      "description": "A fluffy, snow-white wheat flour bun hiding a savory treasure trove of minced pork, quail egg, shiitake mushrooms, and Chinese sausage. Served piping hot, it is a quick and hearty breakfast option."
+    },
+    {
+      "id": 11,
+      "name": "Bánh Ít Trần (Naked Sticky Rice Dumpling)",
+      "image": "images/banh-it-tran.png",
+      "category": "Traditional",
+      "label": "",
+      "price": "1.75",
+      "featured": false,
+      "description": "Unlike leaf-wrapped dumplings, this version showcases its soft, chewy white glutinous rice exterior. Filled with savory shrimp and pork or mung bean, it is topped with scallion oil and dried shrimp floss, served with sweet-and-sour fish sauce."
+    },
+    {
+      "id": 12,
+      "name": "Bánh Ít Lá Gai (Ramie Leaf Cake)",
+      "image": "images/banh-it-la-gai.png",
+      "category": "Traditional",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "A famous specialty from Binh Dinh province. Pounded ramie leaves mixed with sticky rice flour create a deep black hue and herbal aroma, encasing a rich, unforgettable filling of sweet mung bean and shredded coconut."
+    },
+    {
+      "id": 13,
+      "name": "Bánh Bèo (Water Fern Cake)",
+      "image": "images/banh-beo.png",
+      "category": "Savory Dish",
+      "label": "",
+      "price": "2.00",
+      "featured": false,
+      "description": "Delicate steamed rice cakes shaped like water fern petals in small ceramic dishes. Each cake has a center dimple topped with dried shrimp floss, scallion oil, and crispy pork skin or croutons, served with spicy Central-style fish sauce."
+    },
+    {
+      "id": 14,
+      "name": "Bánh Nậm (Flat Steamed Rice Dumpling)",
+      "image": "images/banh-nam.png",
+      "category": "Steamed Cake",
+      "label": "",
+      "price": "2.00",
+      "featured": false,
+      "description": "A refined Hue delicacy made by spreading smooth rice batter thinly onto a banana leaf and topping it with finely minced, seasoned shrimp and pork. Soft, savory, and remarkably delicate."
+    },
+    {
+      "id": 15,
+      "name": "Bánh Lọc (Tapioca Dumpling)",
+      "image": "images/banh-loc.png",
+      "category": "Savory Dish",
+      "label": "",
+      "price": "2.00",
+      "featured": false,
+      "description": "Crafted from tapioca starch, the translucent, chewy wrapper reveals whole braised shrimp and pork belly inside. The savory filling paired with fiery Hue chili fish sauce delivers a bold burst of flavor."
+    },
+    {
+      "id": 16,
+      "name": "Bánh Canh (Thick Noodle Soup)",
+      "image": "images/banh-canh.png",
+      "category": "Savory Dish",
+      "label": "",
+      "price": "2.99",
+      "featured": false,
+      "description": "Features thick, round noodles made from rice or tapioca flour in a slightly viscous, naturally sweet broth simmered from pork bones, shrimp, or fish. A filling staple across Central and Southern Vietnam."
+    },
+    {
+      "id": 17,
+      "name": "Bánh Hỏi (Woven Rice Vermicelli)",
+      "image": "images/banh-hoi.png",
+      "category": "Side Dish",
+      "label": "",
+      "price": "2.99",
+      "featured": false,
+      "description": "Fine vermicelli strands intricately woven into delicate sheets and brushed with fragrant scallion oil. Traditionally served alongside crispy roast pork or pork offal, fresh herbs, and garlic-chili fish sauce."
+    },
+    {
+      "id": 18,
+      "name": "Bánh Căn (Mini Clay-Pot Pancakes)",
+      "image": "images/banh-can.png",
+      "category": "Baked Cake",
+      "label": "",
+      "price": "2.50",
+      "featured": false,
+      "description": "Small round rice cakes baked without oil in terracotta molds, yielding a crisp exterior and fluffy center. Often topped with quail eggs, squid, or shrimp, this is a signature dish of Ninh Thuan and Binh Thuan."
+    },
+    {
+      "id": 19,
+      "name": "Bánh Khọt (Mini Savory Fried Pancakes)",
+      "image": "images/banh-khot.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "2.50",
+      "featured": false,
+      "description": "Similar to Banh Can but fried in oil for extra crispiness and richness. Tinted golden with turmeric and topped with fresh shrimp and shrimp floss, it is wrapped in abundant wild herbs and dipped in fish sauce."
+    },
+    {
+      "id": 20,
+      "name": "Bánh Tiêu (Hollow Fried Dough)",
+      "image": "images/banh-tieu.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "0.99",
+      "featured": false,
+      "description": "A humble street snack made from leavened wheat dough deep-fried until puffed and hollow inside. Coated in aromatic white sesame seeds with a subtle sweetness, it is light and addictive."
+    },
+    {
+      "id": 21,
+      "name": "Bánh Cam (Sesame Balls)",
+      "image": "images/banh-cam.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Also known as Banh Ran in the North, this crispy glutinous rice shell is coated in sesame seeds or sugar glaze and filled with rich, sweet mung bean paste."
+    },
+    {
+      "id": 22,
+      "name": "Bánh Chuối Chiên (Fried Banana Fritter)",
+      "image": "images/banh-chuoi-chien.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "0.99",
+      "featured": false,
+      "description": "Ripe Siamese bananas flattened, dipped in a lightly turmeric-tinted sesame rice batter, and deep-fried until golden. The crunchy crust encases warm, sweet banana, making it a \"national\" rainy-day snack."
+    },
+    {
+      "id": 23,
+      "name": "Bánh Khoai (Sweet Potato Fritter)",
+      "image": "images/banh-khoai.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Thinly julienned sweet potatoes mixed into a lightly sweetened batter and fried until crisp. The natural sweetness of the potato blends harmoniously with the crunchy golden crust."
+    },
+    {
+      "id": 24,
+      "name": "Bánh Đúc (Plain Rice Pudding Cake)",
+      "image": "images/banh-duc.png",
+      "category": "Soft Cake",
+      "label": "",
+      "price": "1.50",
+      "featured": false,
+      "description": "Depending on the region, Banh Duc is served savory with minced pork and wood ear mushrooms in the North, or sweet with pandan, coconut milk, and palm syrup in the South—always prized for its velvety, smooth texture."
+    },
+    {
+      "id": 25,
+      "name": "Bánh Phu Thê (Husband and Wife Cake)",
+      "image": "images/banh-phu-the.png",
+      "category": "Traditional",
+      "label": "",
+      "price": "1.75",
+      "featured": false,
+      "description": "Also called Banh Su Se, this translucent golden tapioca cake has a pleasant chewiness and a sweet mung bean filling. Traditionally featured at Vietnamese weddings, it symbolizes marital fidelity and harmony."
+    },
+    {
+      "id": 26,
+      "name": "Bánh Cốm (Green Sticky Rice Cake)",
+      "image": "images/banh-com.png",
+      "category": "Sweet Cake",
+      "label": "",
+      "price": "1.75",
+      "featured": false,
+      "description": "A renowned Hanoi specialty tied to Hang Than Street. Crafted from fragrant young green rice flakes wrapped around smooth mung bean paste, its soothing jade color and fresh harvest aroma make it iconic."
+    },
+    {
+      "id": 27,
+      "name": "Bánh Gai (Thorny Leaf Cake)",
+      "image": "images/banh-gai.png",
+      "category": "Traditional",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "Jet-black from ramie leaves, this chewy, deeply sweet glutinous rice cake is filled with a rich blend of mung beans, shredded coconut, and candied winter melon—a rustic countryside specialty often gifted to loved ones."
+    },
+    {
+      "id": 28,
+      "name": "Bánh Dày (Pounded Sticky Rice Cake)",
+      "image": "images/banh-day.png",
+      "category": "Traditional",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "Paired with Banh Chung, round white Banh Day symbolizes the Sky. Made from pounded, ultra-chewy glutinous rice, two soft discs sandwiching a slice of savory Vietnamese pork roll make a simple yet satisfying breakfast."
+    },
+    {
+      "id": 29,
+      "name": "Bánh Rán (Vietnamese Fried Dumpling)",
+      "image": "images/banh-ran.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Available in sugar-coated or honey-glazed sweet varieties with mung bean filling, as well as a savory version stuffed with minced pork and glass noodles served alongside green papaya fish sauce."
+    },
+    {
+      "id": 30,
+      "name": "Bánh Tai Yến (Bird's Nest Cake)",
+      "image": "images/banh-tai-yen.png",
+      "category": "Fried Cake",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Shaped like a swiftlet's nest, this Mekong Delta specialty is fried in a small pan to create lacy, crispy edges around a soft, puffed center, carrying a gentle sweetness of rice flour and coconut milk."
+    },
+    {
+      "id": 31,
+      "name": "Bánh In (Pressed Rice Flour Cake)",
+      "image": "images/banh-in.png",
+      "category": "Dry Cake",
+      "label": "",
+      "price": "1.50",
+      "featured": false,
+      "description": "A traditional ceremonial cake used for ancestral offerings and Tet hospitality. Made by pressing roasted glutinous rice flour and sugar into carved wooden molds, it has a crisp, melt-in-your-mouth texture ideal with tea."
+    },
+    {
+      "id": 32,
+      "name": "Cà Phê Sữa Đá (Vietnamese Iced Milk Coffee)",
+      "image": "images/ca-phe-sua-da.png",
+      "category": "Beverage",
+      "label": "Best Seller",
+      "price": "1.50",
+      "featured": true,
+      "description": "Bold dark-roasted Vietnamese phin coffee slowly dripped over sweetened condensed milk and poured over ice—creamy, intensely aromatic, and the iconic partner for Banh Mi."
+    },
+    {
+      "id": 33,
+      "name": "Cà Phê Đen Đá (Vietnamese Iced Black Coffee)",
+      "image": "images/ca-phe-den.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "Pure, full-bodied Robusta coffee brewed through a traditional metal phin filter, delivering deep roasted cocoa notes that balance sweet Southern cakes."
+    },
+    {
+      "id": 34,
+      "name": "Trà Chanh (Vietnamese Lemon Iced Tea)",
+      "image": "images/tra-chanh.png",
+      "category": "Beverage",
+      "label": "Refreshing",
+      "price": "1.00",
+      "featured": true,
+      "description": "Crisp green tea shaken with freshly squeezed lime juice, light cane syrup, and ice—bright, zesty, and ideal for cutting through savory fried pancakes."
+    },
+    {
+      "id": 35,
+      "name": "Trà Xanh Nóng (Hot Green Tea)",
+      "image": "images/tra-xanh.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "0.99",
+      "featured": false,
+      "description": "Fragrant Thai Nguyen green tea leaves steeped to a clear golden-green infusion with a pleasant astringency that cleanses the palate after sticky rice cakes."
+    },
+    {
+      "id": 36,
+      "name": "Trà Sen Hồ Tây (West Lake Lotus Tea)",
+      "image": "images/tra-sen.png",
+      "category": "Beverage",
+      "label": "Premium",
+      "price": "1.75",
+      "featured": true,
+      "description": "Fine green tea leaves scented with fragrant pink lotus blossoms from Hanoi's West Lake, offering a delicate floral aroma crafted for ceremonial treats."
+    },
+    {
+      "id": 37,
+      "name": "Trà Lá Dứa (Pandan Herbal Tea)",
+      "image": "images/tra-la-dua.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Lightly brewed tea infused with fresh aromatic pandan leaves, delivering a soothing vanilla-like herbal fragrance."
+    },
+    {
+      "id": 38,
+      "name": "Trà Gừng Ấm (Warm Ginger Tea)",
+      "image": "images/tra-gung.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.25",
+      "featured": false,
+      "description": "Soothing black tea simmered with sliced fresh ginger and a touch of honey, warming the palate alongside steamed Hue rice dumplings."
+    },
+    {
+      "id": 39,
+      "name": "Trà Đá (Traditional Iced Tea)",
+      "image": "images/tra-da.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "0.50",
+      "featured": false,
+      "description": "Light, chilled jasmine-scented iced tea—Vietnam's everyday street-side refreshment that pairs effortlessly with any savory or sweet dish."
+    },
+    {
+      "id": 40,
+      "name": "Trà Sữa Truyền Thống (Classic Milk Tea)",
+      "image": "images/tra-sua.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.75",
+      "featured": false,
+      "description": "Rich Assam black tea blended with velvety milk for a smooth, lightly sweet finish loved alongside cream puffs and sweet pastries."
+    },
+    {
+      "id": 41,
+      "name": "Sữa Đậu Nành (Fresh Soy Milk)",
+      "image": "images/sua-dau-nanh.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Smooth, house-made roasted soybean milk lightly scented with pandan leaves—served warm or chilled as a comforting morning companion."
+    },
+    {
+      "id": 42,
+      "name": "Nước Mía Tươi (Fresh Sugarcane Juice)",
+      "image": "images/nuoc-mia.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.00",
+      "featured": false,
+      "description": "Freshly pressed sugarcane juice with a bright squeeze of calamansi lime, naturally sweet and cooling on warm afternoons."
+    },
+    {
+      "id": 43,
+      "name": "Nước Ép Cam Tươi (Fresh Squeezed Orange Juice)",
+      "image": "images/nuoc-cam.png",
+      "category": "Beverage",
+      "label": "",
+      "price": "1.50",
+      "featured": false,
+      "description": "Chilled, freshly squeezed Vietnamese oranges bursting with natural citrus sweetness and vitamin C."
+    }
+  ],
+  "comments": [
+    {
+      "id": 0,
+      "dishId": 0,
+      "rating": 5,
+      "comment": "Crispy baguette, generous fillings, and pairs amazingly with iced milk coffee!",
+      "author": "Minh Anh",
+      "date": "2025-10-16T10:15:00.000Z"
+    },
+    {
+      "id": 1,
+      "dishId": 0,
+      "rating": 5,
+      "comment": "The liver pate and pickled veggies balance the richness perfectly.",
+      "author": "Hoang Nam",
+      "date": "2025-10-18T13:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "dishId": 0,
+      "rating": 4,
+      "comment": "Crunchy crust on the outside, warm and soft inside. Best breakfast ever.",
+      "author": "Thu Ha",
+      "date": "2025-10-20T16:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "dishId": 0,
+      "rating": 5,
+      "comment": "Authentic street-style flavor with savory char siu pork.",
+      "author": "Quoc Bao",
+      "date": "2025-10-22T19:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "dishId": 0,
+      "rating": 5,
+      "comment": "Never gets old—easily my favorite Vietnamese sandwich.",
+      "author": "Lan Phuong",
+      "date": "2025-10-24T10:15:00.000Z"
+    },
+    {
+      "id": 5,
+      "dishId": 1,
+      "rating": 5,
+      "comment": "Golden crispy Banh Xeo, super fresh herbs, and perfectly balanced dipping sauce.",
+      "author": "Tuan Kiet",
+      "date": "2025-10-26T10:15:00.000Z"
+    },
+    {
+      "id": 6,
+      "dishId": 1,
+      "rating": 5,
+      "comment": "Love the turmeric aroma and crunchy edges wrapped in mustard greens.",
+      "author": "Ngoc Mai",
+      "date": "2025-10-28T13:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "dishId": 1,
+      "rating": 4,
+      "comment": "Generous shrimp and pork filling, not overly greasy at all.",
+      "author": "Duc Thinh",
+      "date": "2025-10-30T16:15:00.000Z"
+    },
+    {
+      "id": 8,
+      "dishId": 1,
+      "rating": 5,
+      "comment": "Pairs wonderfully with cold lemon iced tea on a sunny afternoon.",
+      "author": "Thanh Truc",
+      "date": "2025-11-01T19:15:00.000Z"
+    },
+    {
+      "id": 9,
+      "dishId": 1,
+      "rating": 5,
+      "comment": "Crispy texture stays intact until the very last bite.",
+      "author": "Gia Huy",
+      "date": "2025-11-03T10:15:00.000Z"
+    },
+    {
+      "id": 10,
+      "dishId": 2,
+      "rating": 5,
+      "comment": "Silky thin rice sheets with fragrant wood ear mushrooms and shallots.",
+      "author": "Khanh Linh",
+      "date": "2025-11-05T10:15:00.000Z"
+    },
+    {
+      "id": 11,
+      "dishId": 2,
+      "rating": 4,
+      "comment": "Light, delicate, and comforting with warm cinnamon pork sausage.",
+      "author": "Minh Tri",
+      "date": "2025-11-07T13:15:00.000Z"
+    },
+    {
+      "id": 12,
+      "dishId": 2,
+      "rating": 5,
+      "comment": "The dipping sauce is subtly sweet and aromatic—true Hanoi style.",
+      "author": "Thao Vy",
+      "date": "2025-11-09T16:15:00.000Z"
+    },
+    {
+      "id": 13,
+      "dishId": 2,
+      "rating": 5,
+      "comment": "Freshly steamed to order, melts right on the tongue.",
+      "author": "Anh Khoa",
+      "date": "2025-11-11T19:15:00.000Z"
+    },
+    {
+      "id": 14,
+      "dishId": 2,
+      "rating": 5,
+      "comment": "A gentle yet satisfying morning meal with hot green tea.",
+      "author": "Bao Ngoc",
+      "date": "2025-11-13T10:15:00.000Z"
+    },
+    {
+      "id": 15,
+      "dishId": 3,
+      "rating": 5,
+      "comment": "Soft, smooth rice batter wrapping a rich, peppery pork filling.",
+      "author": "Phuoc Loc",
+      "date": "2025-11-15T10:15:00.000Z"
+    },
+    {
+      "id": 16,
+      "dishId": 3,
+      "rating": 4,
+      "comment": "Warm, comforting, and smells subtly of steamed banana leaves.",
+      "author": "My Duyen",
+      "date": "2025-11-17T13:15:00.000Z"
+    },
+    {
+      "id": 17,
+      "dishId": 3,
+      "rating": 5,
+      "comment": "Perfect afternoon snack paired with warm soy milk.",
+      "author": "Trung Hieu",
+      "date": "2025-11-19T16:15:00.000Z"
+    },
+    {
+      "id": 18,
+      "dishId": 3,
+      "rating": 5,
+      "comment": "Tender texture that literally melts in your mouth.",
+      "author": "Kim Ngan",
+      "date": "2025-11-21T19:15:00.000Z"
+    },
+    {
+      "id": 19,
+      "dishId": 3,
+      "rating": 4,
+      "comment": "Well-seasoned minced meat and mushrooms—very filling.",
+      "author": "Van Hung",
+      "date": "2025-11-23T10:15:00.000Z"
+    },
+    {
+      "id": 20,
+      "dishId": 4,
+      "rating": 5,
+      "comment": "Fragrant sticky rice with creamy mung bean and savory pork belly.",
+      "author": "Hong Nhung",
+      "date": "2025-11-25T10:15:00.000Z"
+    },
+    {
+      "id": 21,
+      "dishId": 4,
+      "rating": 5,
+      "comment": "Brings back warm family memories of Lunar New Year in the South.",
+      "author": "Quang Vinh",
+      "date": "2025-11-27T13:15:00.000Z"
+    },
+    {
+      "id": 22,
+      "dishId": 4,
+      "rating": 4,
+      "comment": "Chewy glutinous rice wrapped tightly in aromatic banana leaves.",
+      "author": "Yen Nhi",
+      "date": "2025-11-29T16:15:00.000Z"
+    },
+    {
+      "id": 23,
+      "dishId": 4,
+      "rating": 5,
+      "comment": "Delicious both steamed and pan-fried until golden crispy.",
+      "author": "Tan Phat",
+      "date": "2025-12-01T19:15:00.000Z"
+    },
+    {
+      "id": 24,
+      "dishId": 4,
+      "rating": 5,
+      "comment": "Rich flavor balanced nicely with a cup of hot green tea.",
+      "author": "Dieu Linh",
+      "date": "2025-12-03T10:15:00.000Z"
+    },
+    {
+      "id": 25,
+      "dishId": 5,
+      "rating": 5,
+      "comment": "Chewy, fragrant sticky rice infused with dong leaf aroma—authentic traditional taste.",
+      "author": "Hai Dang",
+      "date": "2025-12-05T10:15:00.000Z"
+    },
+    {
+      "id": 26,
+      "dishId": 5,
+      "rating": 5,
+      "comment": "Generous peppered pork filling and buttery yellow mung beans.",
+      "author": "Bich Tram",
+      "date": "2025-12-07T13:15:00.000Z"
+    },
+    {
+      "id": 27,
+      "dishId": 5,
+      "rating": 5,
+      "comment": "A timeless cultural masterpiece that tastes amazing with pickled onions.",
+      "author": "Nhat Minh",
+      "date": "2025-12-09T16:15:00.000Z"
+    },
+    {
+      "id": 28,
+      "dishId": 5,
+      "rating": 4,
+      "comment": "Soft, rich, and deeply satisfying—true taste of Vietnamese Tet.",
+      "author": "Cam Tu",
+      "date": "2025-12-11T19:15:00.000Z"
+    },
+    {
+      "id": 29,
+      "dishId": 5,
+      "rating": 5,
+      "comment": "Every slice holds together neatly with wonderful aroma.",
+      "author": "Hoai Nam",
+      "date": "2025-12-13T10:15:00.000Z"
+    },
+    {
+      "id": 30,
+      "dishId": 6,
+      "rating": 5,
+      "comment": "Spongy honeycomb texture with rich coconut milk and palm sugar sweetness.",
+      "author": "Phuong Thao",
+      "date": "2025-12-15T10:15:00.000Z"
+    },
+    {
+      "id": 31,
+      "dishId": 6,
+      "rating": 4,
+      "comment": "Light, bouncy, and not overly sweet—great with black coffee.",
+      "author": "Duy Khanh",
+      "date": "2025-12-17T13:15:00.000Z"
+    },
+    {
+      "id": 32,
+      "dishId": 6,
+      "rating": 5,
+      "comment": "Fragrant coconut aroma in every soft, chewy bite.",
+      "author": "Uyen Nhi",
+      "date": "2025-12-19T16:15:00.000Z"
+    },
+    {
+      "id": 33,
+      "dishId": 6,
+      "rating": 5,
+      "comment": "Rustic Southern dessert made with authentic fermented rice batter.",
+      "author": "Thanh Son",
+      "date": "2025-12-21T19:15:00.000Z"
+    },
+    {
+      "id": 34,
+      "dishId": 6,
+      "rating": 4,
+      "comment": "Airy crumb and lovely caramel notes from palm sugar.",
+      "author": "Mai Chi",
+      "date": "2025-12-23T10:15:00.000Z"
+    },
+    {
+      "id": 35,
+      "dishId": 7,
+      "rating": 5,
+      "comment": "Chewy pandan and mung bean layers that peel apart so satisfyingly!",
+      "author": "Tien Dat",
+      "date": "2025-12-25T10:15:00.000Z"
+    },
+    {
+      "id": 36,
+      "dishId": 7,
+      "rating": 5,
+      "comment": "Natural pandan fragrance and creamy coconut richness.",
+      "author": "Kieu Oanh",
+      "date": "2025-12-27T13:15:00.000Z"
+    },
+    {
+      "id": 37,
+      "dishId": 7,
+      "rating": 4,
+      "comment": "Soft, elastic, and mildly sweet—a childhood favorite.",
+      "author": "Gia Bao",
+      "date": "2025-12-29T16:15:00.000Z"
+    },
+    {
+      "id": 38,
+      "dishId": 7,
+      "rating": 5,
+      "comment": "Beautiful green and yellow layers with balanced flavor.",
+      "author": "Truc Quynh",
+      "date": "2025-12-31T19:15:00.000Z"
+    },
+    {
+      "id": 39,
+      "dishId": 7,
+      "rating": 5,
+      "comment": "Pairs effortlessly with fragrant pandan tea.",
+      "author": "Huu Nghia",
+      "date": "2026-01-02T10:15:00.000Z"
+    },
+    {
+      "id": 40,
+      "dishId": 8,
+      "rating": 5,
+      "comment": "Silky smooth custard with a bittersweet amber caramel glaze.",
+      "author": "Ha My",
+      "date": "2026-01-04T10:15:00.000Z"
+    },
+    {
+      "id": 41,
+      "dishId": 8,
+      "rating": 5,
+      "comment": "No air bubbles at all, creamy and refreshing when chilled.",
+      "author": "Minh Quan",
+      "date": "2026-01-06T13:15:00.000Z"
+    },
+    {
+      "id": 42,
+      "dishId": 8,
+      "rating": 4,
+      "comment": "Adding a splash of iced milk coffee on top makes it heavenly.",
+      "author": "Lan Anh",
+      "date": "2026-01-08T16:15:00.000Z"
+    },
+    {
+      "id": 43,
+      "dishId": 8,
+      "rating": 5,
+      "comment": "Rich egg and milk flavor without any eggy aftertaste.",
+      "author": "Trong Nghia",
+      "date": "2026-01-10T19:15:00.000Z"
+    },
+    {
+      "id": 44,
+      "dishId": 8,
+      "rating": 5,
+      "comment": "The ideal light dessert after any savory meal.",
+      "author": "Thuy Tien",
+      "date": "2026-01-12T10:15:00.000Z"
+    },
+    {
+      "id": 45,
+      "dishId": 9,
+      "rating": 5,
+      "comment": "Light choux shell bursting with cool, velvety vanilla custard.",
+      "author": "Duc Anh",
+      "date": "2026-01-14T10:15:00.000Z"
+    },
+    {
+      "id": 46,
+      "dishId": 9,
+      "rating": 5,
+      "comment": "Generously filled and never overly sugary.",
+      "author": "Thanh Tam",
+      "date": "2026-01-16T13:15:00.000Z"
+    },
+    {
+      "id": 47,
+      "dishId": 9,
+      "rating": 4,
+      "comment": "Soft pastry that goes great with afternoon milk tea.",
+      "author": "Nhat Huy",
+      "date": "2026-01-18T16:15:00.000Z"
+    },
+    {
+      "id": 48,
+      "dishId": 9,
+      "rating": 5,
+      "comment": "Creamy, chilled filling melts right in your mouth.",
+      "author": "Bao Tran",
+      "date": "2026-01-20T19:15:00.000Z"
+    },
+    {
+      "id": 49,
+      "dishId": 9,
+      "rating": 5,
+      "comment": "Freshly baked batch with rich, smooth cream inside.",
+      "author": "Quoc Trung",
+      "date": "2026-01-22T10:15:00.000Z"
+    },
+    {
+      "id": 50,
+      "dishId": 10,
+      "rating": 5,
+      "comment": "Fluffy white bun packed with savory pork, quail egg, and Chinese sausage.",
+      "author": "Kim Chi",
+      "date": "2026-01-24T10:15:00.000Z"
+    },
+    {
+      "id": 51,
+      "dishId": 10,
+      "rating": 5,
+      "comment": "Steaming hot and hearty—keeps me full all morning.",
+      "author": "Hoang Long",
+      "date": "2026-01-26T13:15:00.000Z"
+    },
+    {
+      "id": 52,
+      "dishId": 10,
+      "rating": 4,
+      "comment": "Soft dough that is not dry at all, very juicy filling.",
+      "author": "Ngoc Han",
+      "date": "2026-01-28T16:15:00.000Z"
+    },
+    {
+      "id": 53,
+      "dishId": 10,
+      "rating": 5,
+      "comment": "Shiitake mushrooms add wonderful aroma to the meat filling.",
+      "author": "Minh Duc",
+      "date": "2026-01-30T19:15:00.000Z"
+    },
+    {
+      "id": 54,
+      "dishId": 10,
+      "rating": 5,
+      "comment": "Classic combo with a warm bottle of soy milk.",
+      "author": "Thu Trang",
+      "date": "2026-02-01T10:15:00.000Z"
+    },
+    {
+      "id": 55,
+      "dishId": 11,
+      "rating": 5,
+      "comment": "Soft, chewy sticky rice dumplings topped with fragrant scallion oil and shrimp floss.",
+      "author": "Thanh Tung",
+      "date": "2026-02-03T10:15:00.000Z"
+    },
+    {
+      "id": 56,
+      "dishId": 11,
+      "rating": 4,
+      "comment": "Simple, rustic, and delicious when drizzled with sweet-and-sour fish sauce.",
+      "author": "Ngoc Bich",
+      "date": "2026-02-05T13:15:00.000Z"
+    },
+    {
+      "id": 57,
+      "dishId": 11,
+      "rating": 5,
+      "comment": "Chewy wrapper without being heavy, savory shrimp-pork center.",
+      "author": "Hoang Yen",
+      "date": "2026-02-07T16:15:00.000Z"
+    },
+    {
+      "id": 58,
+      "dishId": 11,
+      "rating": 5,
+      "comment": "Authentic Central coastal flavor—very addictive.",
+      "author": "Minh Hieu",
+      "date": "2026-02-09T19:15:00.000Z"
+    },
+    {
+      "id": 59,
+      "dishId": 11,
+      "rating": 5,
+      "comment": "Freshly steamed and served warm with hot tea.",
+      "author": "Phuong Uyen",
+      "date": "2026-02-11T10:15:00.000Z"
+    },
+    {
+      "id": 60,
+      "dishId": 12,
+      "rating": 5,
+      "comment": "Unique herbal aroma from ramie leaves with sweet mung bean and coconut.",
+      "author": "Quang Khai",
+      "date": "2026-02-13T10:15:00.000Z"
+    },
+    {
+      "id": 61,
+      "dishId": 12,
+      "rating": 5,
+      "comment": "A true Binh Dinh specialty—chewy, fragrant, and deeply flavorful.",
+      "author": "Thao Nguyen",
+      "date": "2026-02-15T13:15:00.000Z"
+    },
+    {
+      "id": 62,
+      "dishId": 12,
+      "rating": 4,
+      "comment": "The shredded coconut inside adds a lovely crunch to the smooth paste.",
+      "author": "Tuan Anh",
+      "date": "2026-02-17T16:15:00.000Z"
+    },
+    {
+      "id": 63,
+      "dishId": 12,
+      "rating": 5,
+      "comment": "Rich sweetness that balances beautifully with unsweetened green tea.",
+      "author": "Bich Ngoc",
+      "date": "2026-02-19T19:15:00.000Z"
+    },
+    {
+      "id": 64,
+      "dishId": 12,
+      "rating": 5,
+      "comment": "Soft, non-sticky texture even after cooling down.",
+      "author": "Duc Minh",
+      "date": "2026-02-21T10:15:00.000Z"
+    },
+    {
+      "id": 65,
+      "dishId": 13,
+      "rating": 5,
+      "comment": "Cute little steamed rice cakes loaded with savory shrimp floss and crispy bits.",
+      "author": "Khanh Van",
+      "date": "2026-02-23T10:15:00.000Z"
+    },
+    {
+      "id": 66,
+      "dishId": 13,
+      "rating": 5,
+      "comment": "The spicy Central-style fish sauce brings the whole tray to life.",
+      "author": "Gia Lac",
+      "date": "2026-02-25T13:15:00.000Z"
+    },
+    {
+      "id": 67,
+      "dishId": 13,
+      "rating": 4,
+      "comment": "Light, delicate, and fun to eat by the tray with friends.",
+      "author": "Hoang Oanh",
+      "date": "2026-02-27T16:15:00.000Z"
+    },
+    {
+      "id": 68,
+      "dishId": 13,
+      "rating": 5,
+      "comment": "Soft rice batter with fragrant scallion oil—super authentic.",
+      "author": "Tan Tai",
+      "date": "2026-03-01T19:15:00.000Z"
+    },
+    {
+      "id": 69,
+      "dishId": 13,
+      "rating": 5,
+      "comment": "Every tiny ceramic dish is packed with flavor.",
+      "author": "My Linh",
+      "date": "2026-03-03T10:15:00.000Z"
+    },
+    {
+      "id": 70,
+      "dishId": 14,
+      "rating": 5,
+      "comment": "Delicate Hue flat rice dumpling steamed in banana leaf with savory shrimp paste.",
+      "author": "Trong Nhan",
+      "date": "2026-03-05T10:15:00.000Z"
+    },
+    {
+      "id": 71,
+      "dishId": 14,
+      "rating": 5,
+      "comment": "Smooth, light, and refined—melts effortlessly with a dash of chili fish sauce.",
+      "author": "Kim Anh",
+      "date": "2026-03-07T13:15:00.000Z"
+    },
+    {
+      "id": 72,
+      "dishId": 14,
+      "rating": 4,
+      "comment": "Subtle banana leaf aroma makes it feel so traditional.",
+      "author": "Van Tuan",
+      "date": "2026-03-09T16:15:00.000Z"
+    },
+    {
+      "id": 73,
+      "dishId": 14,
+      "rating": 5,
+      "comment": "Gentle on the stomach and pairs nicely with warm ginger tea.",
+      "author": "Ngoc Diep",
+      "date": "2026-03-11T19:15:00.000Z"
+    },
+    {
+      "id": 74,
+      "dishId": 14,
+      "rating": 5,
+      "comment": "Royal Hue elegance in every bite.",
+      "author": "Minh Chau",
+      "date": "2026-03-13T10:15:00.000Z"
+    },
+    {
+      "id": 75,
+      "dishId": 15,
+      "rating": 5,
+      "comment": "Crystal-clear chewy tapioca wrapper with savory caramelized shrimp inside!",
+      "author": "Minh Anh",
+      "date": "2026-03-15T10:15:00.000Z"
+    },
+    {
+      "id": 76,
+      "dishId": 15,
+      "rating": 5,
+      "comment": "The bouncy texture and fiery Hue dipping sauce are unbeatable.",
+      "author": "Hoang Nam",
+      "date": "2026-03-17T13:15:00.000Z"
+    },
+    {
+      "id": 77,
+      "dishId": 15,
+      "rating": 5,
+      "comment": "Rich pork belly and whole shrimp visible right through the translucent skin.",
+      "author": "Thu Ha",
+      "date": "2026-03-19T16:15:00.000Z"
+    },
+    {
+      "id": 78,
+      "dishId": 15,
+      "rating": 4,
+      "comment": "So chewy and flavorful—cooling off with fresh sugarcane juice is a must.",
+      "author": "Quoc Bao",
+      "date": "2026-03-21T19:15:00.000Z"
+    },
+    {
+      "id": 79,
+      "dishId": 15,
+      "rating": 5,
+      "comment": "Best tapioca dumplings I have had outside of Hue.",
+      "author": "Lan Phuong",
+      "date": "2026-03-23T10:15:00.000Z"
+    },
+    {
+      "id": 80,
+      "dishId": 16,
+      "rating": 5,
+      "comment": "Thick, chewy noodles in a naturally sweet, rich bone and shrimp broth.",
+      "author": "Tuan Kiet",
+      "date": "2026-03-25T10:15:00.000Z"
+    },
+    {
+      "id": 81,
+      "dishId": 16,
+      "rating": 5,
+      "comment": "Hearty, warming bowl that hits the spot for lunch.",
+      "author": "Ngoc Mai",
+      "date": "2026-03-27T13:15:00.000Z"
+    },
+    {
+      "id": 82,
+      "dishId": 16,
+      "rating": 4,
+      "comment": "Love the silky broth consistency and fresh toppings.",
+      "author": "Duc Thinh",
+      "date": "2026-03-29T16:15:00.000Z"
+    },
+    {
+      "id": 83,
+      "dishId": 16,
+      "rating": 5,
+      "comment": "A squeeze of lime and fresh chili takes the flavor to another level.",
+      "author": "Thanh Truc",
+      "date": "2026-03-31T19:15:00.000Z"
+    },
+    {
+      "id": 84,
+      "dishId": 16,
+      "rating": 5,
+      "comment": "Comfort food at its finest across Central and Southern Vietnam.",
+      "author": "Gia Huy",
+      "date": "2026-04-02T10:15:00.000Z"
+    },
+    {
+      "id": 85,
+      "dishId": 17,
+      "rating": 5,
+      "comment": "Delicate woven vermicelli sheets brushed with fragrant scallion oil.",
+      "author": "Khanh Linh",
+      "date": "2026-04-04T10:15:00.000Z"
+    },
+    {
+      "id": 86,
+      "dishId": 17,
+      "rating": 5,
+      "comment": "Amazing alongside crispy roast pork, fresh herbs, and garlic fish sauce.",
+      "author": "Minh Tri",
+      "date": "2026-04-06T13:15:00.000Z"
+    },
+    {
+      "id": 87,
+      "dishId": 17,
+      "rating": 4,
+      "comment": "Soft, airy strands that soak up the dipping sauce effortlessly.",
+      "author": "Thao Vy",
+      "date": "2026-04-08T16:15:00.000Z"
+    },
+    {
+      "id": 88,
+      "dishId": 17,
+      "rating": 5,
+      "comment": "Authentic craftsmanship and super fresh presentation.",
+      "author": "Anh Khoa",
+      "date": "2026-04-10T19:15:00.000Z"
+    },
+    {
+      "id": 89,
+      "dishId": 17,
+      "rating": 5,
+      "comment": "Light yet satisfying—great with a pot of hot tea.",
+      "author": "Bao Ngoc",
+      "date": "2026-04-12T10:15:00.000Z"
+    },
+    {
+      "id": 90,
+      "dishId": 18,
+      "rating": 5,
+      "comment": "Baked in clay molds with zero oil—crispy bottom and fluffy center!",
+      "author": "Phuoc Loc",
+      "date": "2026-04-14T10:15:00.000Z"
+    },
+    {
+      "id": 91,
+      "dishId": 18,
+      "rating": 5,
+      "comment": "The quail egg and fresh squid toppings are super sweet and tender.",
+      "author": "My Duyen",
+      "date": "2026-04-16T13:15:00.000Z"
+    },
+    {
+      "id": 92,
+      "dishId": 18,
+      "rating": 4,
+      "comment": "Tastes just like an evening street stall in Phan Rang.",
+      "author": "Trung Hieu",
+      "date": "2026-04-18T16:15:00.000Z"
+    },
+    {
+      "id": 93,
+      "dishId": 18,
+      "rating": 5,
+      "comment": "Dipped into green mango fish sauce—tangy, savory perfection.",
+      "author": "Kim Ngan",
+      "date": "2026-04-20T19:15:00.000Z"
+    },
+    {
+      "id": 94,
+      "dishId": 18,
+      "rating": 5,
+      "comment": "Light, non-greasy, and pairs wonderfully with fresh orange juice.",
+      "author": "Van Hung",
+      "date": "2026-04-22T10:15:00.000Z"
+    },
+    {
+      "id": 95,
+      "dishId": 19,
+      "rating": 5,
+      "comment": "Crispy golden mini pancakes topped with plump shrimp and scallion oil.",
+      "author": "Hong Nhung",
+      "date": "2026-04-24T10:15:00.000Z"
+    },
+    {
+      "id": 96,
+      "dishId": 19,
+      "rating": 5,
+      "comment": "Love wrapping them in fresh mustard greens and papaya pickles.",
+      "author": "Quang Vinh",
+      "date": "2026-04-26T13:15:00.000Z"
+    },
+    {
+      "id": 97,
+      "dishId": 19,
+      "rating": 4,
+      "comment": "Crunchy outer rim with a creamy coconut-turmeric center.",
+      "author": "Yen Nhi",
+      "date": "2026-04-28T16:15:00.000Z"
+    },
+    {
+      "id": 98,
+      "dishId": 19,
+      "rating": 5,
+      "comment": "Brings coastal Vung Tau flavors straight to the table.",
+      "author": "Tan Phat",
+      "date": "2026-04-30T19:15:00.000Z"
+    },
+    {
+      "id": 99,
+      "dishId": 19,
+      "rating": 5,
+      "comment": "Refreshing with lemon iced tea after every crunchy bite.",
+      "author": "Dieu Linh",
+      "date": "2026-05-02T10:15:00.000Z"
+    },
+    {
+      "id": 100,
+      "dishId": 20,
+      "rating": 5,
+      "comment": "Puffed, hollow, and coated in toasted sesame seeds with a gentle sweetness.",
+      "author": "Hai Dang",
+      "date": "2026-05-04T10:15:00.000Z"
+    },
+    {
+      "id": 101,
+      "dishId": 20,
+      "rating": 4,
+      "comment": "Chewy inside, lightly crisp outside—simple street snack perfection.",
+      "author": "Bich Tram",
+      "date": "2026-05-06T13:15:00.000Z"
+    },
+    {
+      "id": 102,
+      "dishId": 20,
+      "rating": 5,
+      "comment": "Best eaten warm right out of the fryer with cold soy milk.",
+      "author": "Nhat Minh",
+      "date": "2026-05-08T16:15:00.000Z"
+    },
+    {
+      "id": 103,
+      "dishId": 20,
+      "rating": 5,
+      "comment": "Not oily at all, with wonderful roasted sesame aroma.",
+      "author": "Cam Tu",
+      "date": "2026-05-10T19:15:00.000Z"
+    },
+    {
+      "id": 104,
+      "dishId": 20,
+      "rating": 4,
+      "comment": "Light, airy, and impossible to stop at just one.",
+      "author": "Hoai Nam",
+      "date": "2026-05-12T10:15:00.000Z"
+    },
+    {
+      "id": 105,
+      "dishId": 21,
+      "rating": 5,
+      "comment": "Crispy glutinous rice shell with smooth, sweet mung bean paste inside.",
+      "author": "Phuong Thao",
+      "date": "2026-05-14T10:15:00.000Z"
+    },
+    {
+      "id": 106,
+      "dishId": 21,
+      "rating": 5,
+      "comment": "Love the crunchy sesame coating and chewy layer underneath.",
+      "author": "Duy Khanh",
+      "date": "2026-05-16T13:15:00.000Z"
+    },
+    {
+      "id": 107,
+      "dishId": 21,
+      "rating": 4,
+      "comment": "Fragrant mung bean filling that isn't overly heavy.",
+      "author": "Uyen Nhi",
+      "date": "2026-05-18T16:15:00.000Z"
+    },
+    {
+      "id": 108,
+      "dishId": 21,
+      "rating": 5,
+      "comment": "Classic afternoon treat alongside a cup of hot tea.",
+      "author": "Thanh Son",
+      "date": "2026-05-20T19:15:00.000Z"
+    },
+    {
+      "id": 109,
+      "dishId": 21,
+      "rating": 5,
+      "comment": "Golden, crispy, and nostalgic.",
+      "author": "Mai Chi",
+      "date": "2026-05-22T10:15:00.000Z"
+    },
+    {
+      "id": 110,
+      "dishId": 22,
+      "rating": 5,
+      "comment": "Super crunchy golden crust hiding warm, sweet caramelized banana inside!",
+      "author": "Tien Dat",
+      "date": "2026-05-24T10:15:00.000Z"
+    },
+    {
+      "id": 111,
+      "dishId": 22,
+      "rating": 5,
+      "comment": "The ultimate rainy-day street snack in Vietnam.",
+      "author": "Kieu Oanh",
+      "date": "2026-05-26T13:15:00.000Z"
+    },
+    {
+      "id": 112,
+      "dishId": 22,
+      "rating": 5,
+      "comment": "Black sesame seeds in the batter add a fantastic nutty crunch.",
+      "author": "Gia Bao",
+      "date": "2026-05-28T16:15:00.000Z"
+    },
+    {
+      "id": 113,
+      "dishId": 22,
+      "rating": 4,
+      "comment": "Naturally sweet ripe Siamese banana—no extra sugar needed.",
+      "author": "Truc Quynh",
+      "date": "2026-05-30T19:15:00.000Z"
+    },
+    {
+      "id": 114,
+      "dishId": 22,
+      "rating": 5,
+      "comment": "Stays crispy for hours and tastes heavenly fresh.",
+      "author": "Huu Nghia",
+      "date": "2026-06-01T10:15:00.000Z"
+    },
+    {
+      "id": 115,
+      "dishId": 23,
+      "rating": 5,
+      "comment": "Crispy julienned sweet potato fritter with natural caramelized sweetness.",
+      "author": "Ha My",
+      "date": "2026-06-03T10:15:00.000Z"
+    },
+    {
+      "id": 116,
+      "dishId": 23,
+      "rating": 4,
+      "comment": "Crunchy, rustic, and comforting on a cool afternoon.",
+      "author": "Minh Quan",
+      "date": "2026-06-05T13:15:00.000Z"
+    },
+    {
+      "id": 117,
+      "dishId": 23,
+      "rating": 5,
+      "comment": "Golden batter hugs the sweet potato strips without feeling heavy.",
+      "author": "Lan Anh",
+      "date": "2026-06-07T16:15:00.000Z"
+    },
+    {
+      "id": 118,
+      "dishId": 23,
+      "rating": 5,
+      "comment": "Great paired with refreshing sugarcane juice.",
+      "author": "Trong Nghia",
+      "date": "2026-06-09T19:15:00.000Z"
+    },
+    {
+      "id": 119,
+      "dishId": 23,
+      "rating": 4,
+      "comment": "Simple ingredients turned into a crispy, irresistible snack.",
+      "author": "Thuy Tien",
+      "date": "2026-06-11T10:15:00.000Z"
+    },
+    {
+      "id": 120,
+      "dishId": 24,
+      "rating": 5,
+      "comment": "Velvety smooth rice pudding cake—comforting, rustic, and full of nostalgia.",
+      "author": "Duc Anh",
+      "date": "2026-06-13T10:15:00.000Z"
+    },
+    {
+      "id": 121,
+      "dishId": 24,
+      "rating": 4,
+      "comment": "Love both the savory minced pork topping and the sweet coconut version.",
+      "author": "Thanh Tam",
+      "date": "2026-06-15T13:15:00.000Z"
+    },
+    {
+      "id": 122,
+      "dishId": 24,
+      "rating": 5,
+      "comment": "Silky texture that glides down effortlessly.",
+      "author": "Nhat Huy",
+      "date": "2026-06-17T16:15:00.000Z"
+    },
+    {
+      "id": 123,
+      "dishId": 24,
+      "rating": 5,
+      "comment": "Fragrant fried shallots and wood ear mushrooms elevate the mild rice base.",
+      "author": "Bao Tran",
+      "date": "2026-06-19T19:15:00.000Z"
+    },
+    {
+      "id": 124,
+      "dishId": 24,
+      "rating": 4,
+      "comment": "Authentic countryside flavor at its finest.",
+      "author": "Quoc Trung",
+      "date": "2026-06-21T10:15:00.000Z"
+    },
+    {
+      "id": 125,
+      "dishId": 25,
+      "rating": 5,
+      "comment": "Translucent, bouncy tapioca cake with sweet mung bean and coconut strands.",
+      "author": "Kim Chi",
+      "date": "2026-06-23T10:15:00.000Z"
+    },
+    {
+      "id": 126,
+      "dishId": 25,
+      "rating": 5,
+      "comment": "Beautiful traditional wedding cake with meaningful symbolism.",
+      "author": "Hoang Long",
+      "date": "2026-06-25T13:15:00.000Z"
+    },
+    {
+      "id": 127,
+      "dishId": 25,
+      "rating": 5,
+      "comment": "Chewy, mildly sweet, and pairs exquisitely with fragrant lotus tea.",
+      "author": "Ngoc Han",
+      "date": "2026-06-27T16:15:00.000Z"
+    },
+    {
+      "id": 128,
+      "dishId": 25,
+      "rating": 4,
+      "comment": "Delicate pandan and sesame notes in every bite.",
+      "author": "Minh Duc",
+      "date": "2026-06-29T19:15:00.000Z"
+    },
+    {
+      "id": 129,
+      "dishId": 25,
+      "rating": 5,
+      "comment": "Neatly wrapped and wonderfully balanced in texture.",
+      "author": "Thu Trang",
+      "date": "2026-07-01T10:15:00.000Z"
+    },
+    {
+      "id": 130,
+      "dishId": 26,
+      "rating": 5,
+      "comment": "Fragrant young green rice flakes wrapped around creamy mung bean paste.",
+      "author": "Thanh Tung",
+      "date": "2026-07-03T10:15:00.000Z"
+    },
+    {
+      "id": 131,
+      "dishId": 26,
+      "rating": 5,
+      "comment": "Tastes like autumn in Hanoi—delicate, chewy, and naturally floral.",
+      "author": "Ngoc Bich",
+      "date": "2026-07-05T13:15:00.000Z"
+    },
+    {
+      "id": 132,
+      "dishId": 26,
+      "rating": 5,
+      "comment": "Subtle sweetness that shines alongside a pot of green tea.",
+      "author": "Hoang Yen",
+      "date": "2026-07-07T16:15:00.000Z"
+    },
+    {
+      "id": 133,
+      "dishId": 26,
+      "rating": 4,
+      "comment": "Soft, chewy green rice aroma lingers pleasantly after every bite.",
+      "author": "Minh Hieu",
+      "date": "2026-07-09T19:15:00.000Z"
+    },
+    {
+      "id": 134,
+      "dishId": 26,
+      "rating": 5,
+      "comment": "An iconic Hanoi gift that never disappoints.",
+      "author": "Phuong Uyen",
+      "date": "2026-07-11T10:15:00.000Z"
+    },
+    {
+      "id": 135,
+      "dishId": 27,
+      "rating": 5,
+      "comment": "Deeply aromatic ramie leaf cake packed with mung bean, coconut, and winter melon.",
+      "author": "Quang Khai",
+      "date": "2026-07-13T10:15:00.000Z"
+    },
+    {
+      "id": 136,
+      "dishId": 27,
+      "rating": 4,
+      "comment": "Chewy, rich, and full of traditional Northern countryside charm.",
+      "author": "Thao Nguyen",
+      "date": "2026-07-15T13:15:00.000Z"
+    },
+    {
+      "id": 137,
+      "dishId": 27,
+      "rating": 5,
+      "comment": "The candied winter melon adds a delightful texture to the smooth filling.",
+      "author": "Tuan Anh",
+      "date": "2026-07-17T16:15:00.000Z"
+    },
+    {
+      "id": 138,
+      "dishId": 27,
+      "rating": 5,
+      "comment": "Sweet and earthy—ideal companion to hot tea.",
+      "author": "Bich Ngoc",
+      "date": "2026-07-19T19:15:00.000Z"
+    },
+    {
+      "id": 139,
+      "dishId": 27,
+      "rating": 5,
+      "comment": "Authentic recipe with generous, flavorful filling.",
+      "author": "Duc Minh",
+      "date": "2026-07-21T10:15:00.000Z"
+    },
+    {
+      "id": 140,
+      "dishId": 28,
+      "rating": 5,
+      "comment": "Ultra-chewy pounded sticky rice sandwiching savory Vietnamese pork roll!",
+      "author": "Khanh Van",
+      "date": "2026-07-23T10:15:00.000Z"
+    },
+    {
+      "id": 141,
+      "dishId": 28,
+      "rating": 5,
+      "comment": "Simple, pure sticky rice aroma with a satisfying chew.",
+      "author": "Gia Lac",
+      "date": "2026-07-25T13:15:00.000Z"
+    },
+    {
+      "id": 142,
+      "dishId": 28,
+      "rating": 4,
+      "comment": "Classic breakfast staple that pairs great with soy milk.",
+      "author": "Hoang Oanh",
+      "date": "2026-07-27T16:15:00.000Z"
+    },
+    {
+      "id": 143,
+      "dishId": 28,
+      "rating": 5,
+      "comment": "Soft, elastic rice discs that never stick to the teeth.",
+      "author": "Tan Tai",
+      "date": "2026-07-29T19:15:00.000Z"
+    },
+    {
+      "id": 144,
+      "dishId": 28,
+      "rating": 5,
+      "comment": "A proud symbol of Vietnamese culinary heritage.",
+      "author": "My Linh",
+      "date": "2026-07-31T10:15:00.000Z"
+    },
+    {
+      "id": 145,
+      "dishId": 29,
+      "rating": 5,
+      "comment": "Crispy golden shell with sweet mung bean paste—and the savory version is amazing too!",
+      "author": "Trong Nhan",
+      "date": "2026-08-02T10:15:00.000Z"
+    },
+    {
+      "id": 146,
+      "dishId": 29,
+      "rating": 5,
+      "comment": "Crunchy outside, soft glutinous layer inside—always fresh and hot.",
+      "author": "Kim Anh",
+      "date": "2026-08-04T13:15:00.000Z"
+    },
+    {
+      "id": 147,
+      "dishId": 29,
+      "rating": 4,
+      "comment": "Love the sugar-glazed version with a cup of hot tea.",
+      "author": "Van Tuan",
+      "date": "2026-08-06T16:15:00.000Z"
+    },
+    {
+      "id": 148,
+      "dishId": 29,
+      "rating": 5,
+      "comment": "Savory pork and glass noodle filling with papaya fish sauce is top-notch.",
+      "author": "Ngoc Diep",
+      "date": "2026-08-08T19:15:00.000Z"
+    },
+    {
+      "id": 149,
+      "dishId": 29,
+      "rating": 5,
+      "comment": "Crispy perfection in every bite.",
+      "author": "Minh Chau",
+      "date": "2026-08-10T10:15:00.000Z"
+    },
+    {
+      "id": 150,
+      "dishId": 30,
+      "rating": 5,
+      "comment": "Crispy lacy edges around a soft, puffed coconut-scented center!",
+      "author": "Minh Anh",
+      "date": "2026-08-12T10:15:00.000Z"
+    },
+    {
+      "id": 151,
+      "dishId": 30,
+      "rating": 5,
+      "comment": "Authentic Mekong Delta street treat—light, chewy, and fragrant.",
+      "author": "Hoang Nam",
+      "date": "2026-08-14T13:15:00.000Z"
+    },
+    {
+      "id": 152,
+      "dishId": 30,
+      "rating": 4,
+      "comment": "Mild sweetness that goes wonderfully with strong black coffee.",
+      "author": "Thu Ha",
+      "date": "2026-08-16T16:15:00.000Z"
+    },
+    {
+      "id": 153,
+      "dishId": 30,
+      "rating": 5,
+      "comment": "Love the contrast between the crunchy rim and pillowy middle.",
+      "author": "Quoc Bao",
+      "date": "2026-08-18T19:15:00.000Z"
+    },
+    {
+      "id": 154,
+      "dishId": 30,
+      "rating": 5,
+      "comment": "Freshly fried and rich with coconut milk aroma.",
+      "author": "Lan Phuong",
+      "date": "2026-08-20T10:15:00.000Z"
+    },
+    {
+      "id": 155,
+      "dishId": 31,
+      "rating": 5,
+      "comment": "Crisp roasted sticky rice cake that melts smoothly on the tongue.",
+      "author": "Tuan Kiet",
+      "date": "2026-08-22T10:15:00.000Z"
+    },
+    {
+      "id": 156,
+      "dishId": 31,
+      "rating": 4,
+      "comment": "Intricate wooden mold patterns and classic Tet nostalgia.",
+      "author": "Ngoc Mai",
+      "date": "2026-08-24T13:15:00.000Z"
+    },
+    {
+      "id": 157,
+      "dishId": 31,
+      "rating": 5,
+      "comment": "Delicate toasted rice aroma that pairs best with hot green tea.",
+      "author": "Duc Thinh",
+      "date": "2026-08-26T16:15:00.000Z"
+    },
+    {
+      "id": 158,
+      "dishId": 31,
+      "rating": 5,
+      "comment": "Not overly sweet, crumbly, and wonderfully fragrant.",
+      "author": "Thanh Truc",
+      "date": "2026-08-28T19:15:00.000Z"
+    },
+    {
+      "id": 159,
+      "dishId": 31,
+      "rating": 5,
+      "comment": "A timeless ceremonial delicacy crafted with true care.",
+      "author": "Gia Huy",
+      "date": "2026-08-30T10:15:00.000Z"
+    },
+    {
+      "id": 160,
+      "dishId": 32,
+      "rating": 5,
+      "comment": "Bold, chocolatey Vietnamese phin coffee balanced by creamy condensed milk!",
+      "author": "Khanh Linh",
+      "date": "2026-09-01T10:15:00.000Z"
+    },
+    {
+      "id": 161,
+      "dishId": 32,
+      "rating": 5,
+      "comment": "Strong caffeine kick and velvety texture—my essential morning drink.",
+      "author": "Minh Tri",
+      "date": "2026-09-03T13:15:00.000Z"
+    },
+    {
+      "id": 162,
+      "dishId": 32,
+      "rating": 5,
+      "comment": "Pairs effortlessly with a crispy Banh Mi.",
+      "author": "Thao Vy",
+      "date": "2026-09-05T16:15:00.000Z"
+    },
+    {
+      "id": 163,
+      "dishId": 32,
+      "rating": 4,
+      "comment": "Rich roasted aroma that stays flavorful even as the ice melts.",
+      "author": "Anh Khoa",
+      "date": "2026-09-07T19:15:00.000Z"
+    },
+    {
+      "id": 164,
+      "dishId": 32,
+      "rating": 5,
+      "comment": "Authentic Saigon-style iced milk coffee done right.",
+      "author": "Bao Ngoc",
+      "date": "2026-09-09T10:15:00.000Z"
+    },
+    {
+      "id": 165,
+      "dishId": 33,
+      "rating": 5,
+      "comment": "Deep, smoky Robusta coffee with zero bitterness—super bold and clean.",
+      "author": "Phuoc Loc",
+      "date": "2026-09-11T10:15:00.000Z"
+    },
+    {
+      "id": 166,
+      "dishId": 33,
+      "rating": 4,
+      "comment": "Great if you prefer unsweetened coffee alongside sweet Vietnamese cakes.",
+      "author": "My Duyen",
+      "date": "2026-09-13T13:15:00.000Z"
+    },
+    {
+      "id": 167,
+      "dishId": 33,
+      "rating": 5,
+      "comment": "Smooth finish with rich dark cocoa notes.",
+      "author": "Trung Hieu",
+      "date": "2026-09-15T16:15:00.000Z"
+    },
+    {
+      "id": 168,
+      "dishId": 33,
+      "rating": 5,
+      "comment": "Slow-dripped through a traditional phin filter for maximum aroma.",
+      "author": "Kim Ngan",
+      "date": "2026-09-17T19:15:00.000Z"
+    },
+    {
+      "id": 169,
+      "dishId": 33,
+      "rating": 5,
+      "comment": "Refreshing, crisp, and energizing.",
+      "author": "Van Hung",
+      "date": "2026-09-19T10:15:00.000Z"
+    },
+    {
+      "id": 170,
+      "dishId": 34,
+      "rating": 5,
+      "comment": "Zesty fresh lime and crisp green tea—instantly refreshing!",
+      "author": "Hong Nhung",
+      "date": "2026-09-21T10:15:00.000Z"
+    },
+    {
+      "id": 171,
+      "dishId": 34,
+      "rating": 5,
+      "comment": "Cuts right through fried dishes like Banh Xeo and Banh Khot.",
+      "author": "Quang Vinh",
+      "date": "2026-09-23T13:15:00.000Z"
+    },
+    {
+      "id": 172,
+      "dishId": 34,
+      "rating": 4,
+      "comment": "Well-balanced sweet and tart ratio, never overly sugary.",
+      "author": "Yen Nhi",
+      "date": "2026-09-25T16:15:00.000Z"
+    },
+    {
+      "id": 173,
+      "dishId": 34,
+      "rating": 5,
+      "comment": "Ice-cold and fragrant with fresh lime zest.",
+      "author": "Tan Phat",
+      "date": "2026-09-27T19:15:00.000Z"
+    },
+    {
+      "id": 174,
+      "dishId": 34,
+      "rating": 5,
+      "comment": "My go-to drink on hot afternoons.",
+      "author": "Dieu Linh",
+      "date": "2026-09-29T10:15:00.000Z"
+    },
+    {
+      "id": 175,
+      "dishId": 35,
+      "rating": 5,
+      "comment": "Pure, soothing Thai Nguyen green tea with a pleasant, clean astringency.",
+      "author": "Hai Dang",
+      "date": "2026-10-01T10:15:00.000Z"
+    },
+    {
+      "id": 176,
+      "dishId": 35,
+      "rating": 5,
+      "comment": "The ultimate companion to sweet sticky rice cakes like Banh Chung and Banh Com.",
+      "author": "Bich Tram",
+      "date": "2026-10-03T13:15:00.000Z"
+    },
+    {
+      "id": 177,
+      "dishId": 35,
+      "rating": 4,
+      "comment": "Served piping hot with a lovely golden-green color.",
+      "author": "Nhat Minh",
+      "date": "2026-10-05T16:15:00.000Z"
+    },
+    {
+      "id": 178,
+      "dishId": 35,
+      "rating": 5,
+      "comment": "Calming, traditional, and cleanses the palate beautifully.",
+      "author": "Cam Tu",
+      "date": "2026-10-07T19:15:00.000Z"
+    },
+    {
+      "id": 179,
+      "dishId": 35,
+      "rating": 5,
+      "comment": "Authentic loose-leaf tea aroma in every sip.",
+      "author": "Hoai Nam",
+      "date": "2026-10-09T10:15:00.000Z"
+    },
+    {
+      "id": 180,
+      "dishId": 36,
+      "rating": 5,
+      "comment": "Delicate, floral lotus fragrance infused into premium green tea leaves.",
+      "author": "Phuong Thao",
+      "date": "2026-10-11T10:15:00.000Z"
+    },
+    {
+      "id": 181,
+      "dishId": 36,
+      "rating": 5,
+      "comment": "Feels like a royal Hanoi tea ceremony—pairs wonderfully with Banh Phu The.",
+      "author": "Duy Khanh",
+      "date": "2026-10-13T13:15:00.000Z"
+    },
+    {
+      "id": 182,
+      "dishId": 36,
+      "rating": 5,
+      "comment": "Subtle, lingering sweetness with zero artificial flavoring.",
+      "author": "Uyen Nhi",
+      "date": "2026-10-15T16:15:00.000Z"
+    },
+    {
+      "id": 183,
+      "dishId": 36,
+      "rating": 4,
+      "comment": "Elegant aroma that elevates any traditional dessert.",
+      "author": "Thanh Son",
+      "date": "2026-10-17T19:15:00.000Z"
+    },
+    {
+      "id": 184,
+      "dishId": 36,
+      "rating": 5,
+      "comment": "So smooth and relaxing to sip slowly.",
+      "author": "Mai Chi",
+      "date": "2026-10-19T10:15:00.000Z"
+    },
+    {
+      "id": 185,
+      "dishId": 37,
+      "rating": 5,
+      "comment": "Soothing vanilla-like herbal aroma from fresh pandan leaves.",
+      "author": "Tien Dat",
+      "date": "2026-10-21T10:15:00.000Z"
+    },
+    {
+      "id": 186,
+      "dishId": 37,
+      "rating": 5,
+      "comment": "Light, caffeine-gentle, and naturally fragrant.",
+      "author": "Kieu Oanh",
+      "date": "2026-10-23T13:15:00.000Z"
+    },
+    {
+      "id": 187,
+      "dishId": 37,
+      "rating": 4,
+      "comment": "Matches the pandan notes in Banh Da Lon amazingly well.",
+      "author": "Gia Bao",
+      "date": "2026-10-25T16:15:00.000Z"
+    },
+    {
+      "id": 188,
+      "dishId": 37,
+      "rating": 5,
+      "comment": "Refreshing both warm and over ice.",
+      "author": "Truc Quynh",
+      "date": "2026-10-27T19:15:00.000Z"
+    },
+    {
+      "id": 189,
+      "dishId": 37,
+      "rating": 5,
+      "comment": "Clean, comforting, and wonderfully aromatic.",
+      "author": "Huu Nghia",
+      "date": "2026-10-29T10:15:00.000Z"
+    },
+    {
+      "id": 190,
+      "dishId": 38,
+      "rating": 5,
+      "comment": "Warming fresh ginger slices steeped with black tea and a touch of honey.",
+      "author": "Ha My",
+      "date": "2026-10-31T10:15:00.000Z"
+    },
+    {
+      "id": 191,
+      "dishId": 38,
+      "rating": 5,
+      "comment": "Comforting on rainy days and pairs wonderfully with steamed Hue cakes.",
+      "author": "Minh Quan",
+      "date": "2026-11-02T13:15:00.000Z"
+    },
+    {
+      "id": 192,
+      "dishId": 38,
+      "rating": 4,
+      "comment": "Just the right amount of gentle ginger spice.",
+      "author": "Lan Anh",
+      "date": "2026-11-04T16:15:00.000Z"
+    },
+    {
+      "id": 193,
+      "dishId": 38,
+      "rating": 5,
+      "comment": "Soothing for the throat and stomach after a savory meal.",
+      "author": "Trong Nghia",
+      "date": "2026-11-06T19:15:00.000Z"
+    },
+    {
+      "id": 194,
+      "dishId": 38,
+      "rating": 5,
+      "comment": "Fragrant, cozy, and naturally sweet.",
+      "author": "Thuy Tien",
+      "date": "2026-11-08T10:15:00.000Z"
+    },
+    {
+      "id": 195,
+      "dishId": 39,
+      "rating": 5,
+      "comment": "Light, crisp jasmine iced tea—simple, refreshing, and timeless.",
+      "author": "Duc Anh",
+      "date": "2026-11-10T10:15:00.000Z"
+    },
+    {
+      "id": 196,
+      "dishId": 39,
+      "rating": 5,
+      "comment": "Goes with literally every dish on the menu.",
+      "author": "Thanh Tam",
+      "date": "2026-11-12T13:15:00.000Z"
+    },
+    {
+      "id": 197,
+      "dishId": 39,
+      "rating": 4,
+      "comment": "Clean floral finish without any heaviness.",
+      "author": "Nhat Huy",
+      "date": "2026-11-14T16:15:00.000Z"
+    },
+    {
+      "id": 198,
+      "dishId": 39,
+      "rating": 5,
+      "comment": "Ice-cold and thirst-quenching.",
+      "author": "Bao Tran",
+      "date": "2026-11-16T19:15:00.000Z"
+    },
+    {
+      "id": 199,
+      "dishId": 39,
+      "rating": 5,
+      "comment": "A true staple of Vietnamese dining.",
+      "author": "Quoc Trung",
+      "date": "2026-11-18T10:15:00.000Z"
+    },
+    {
+      "id": 200,
+      "dishId": 40,
+      "rating": 5,
+      "comment": "Rich black tea base blended with creamy milk—smooth and balanced.",
+      "author": "Kim Chi",
+      "date": "2026-11-20T10:15:00.000Z"
+    },
+    {
+      "id": 201,
+      "dishId": 40,
+      "rating": 5,
+      "comment": "Not overly sweet, so the tea aroma really shines through.",
+      "author": "Hoang Long",
+      "date": "2026-11-22T13:15:00.000Z"
+    },
+    {
+      "id": 202,
+      "dishId": 40,
+      "rating": 4,
+      "comment": "Pairs nicely with cream puffs and sweet pastries.",
+      "author": "Ngoc Han",
+      "date": "2026-11-24T16:15:00.000Z"
+    },
+    {
+      "id": 203,
+      "dishId": 40,
+      "rating": 5,
+      "comment": "Silky mouthfeel and refreshing chilled temperature.",
+      "author": "Minh Duc",
+      "date": "2026-11-26T19:15:00.000Z"
+    },
+    {
+      "id": 204,
+      "dishId": 40,
+      "rating": 5,
+      "comment": "A crowd-pleasing favorite for afternoon tea time.",
+      "author": "Thu Trang",
+      "date": "2026-11-28T10:15:00.000Z"
+    },
+    {
+      "id": 205,
+      "dishId": 41,
+      "rating": 5,
+      "comment": "Smooth, house-made roasted soy milk with a subtle hint of pandan.",
+      "author": "Thanh Tung",
+      "date": "2026-11-30T10:15:00.000Z"
+    },
+    {
+      "id": 206,
+      "dishId": 41,
+      "rating": 5,
+      "comment": "Creamy, comforting, and delicious served warm with Banh Bao or Banh Gio.",
+      "author": "Ngoc Bich",
+      "date": "2026-12-02T13:15:00.000Z"
+    },
+    {
+      "id": 207,
+      "dishId": 41,
+      "rating": 4,
+      "comment": "Lightly sweetened so the natural nutty soybean flavor stands out.",
+      "author": "Hoang Yen",
+      "date": "2026-12-04T16:15:00.000Z"
+    },
+    {
+      "id": 208,
+      "dishId": 41,
+      "rating": 5,
+      "comment": "Freshly pressed every morning—you can really taste the difference.",
+      "author": "Minh Hieu",
+      "date": "2026-12-06T19:15:00.000Z"
+    },
+    {
+      "id": 209,
+      "dishId": 41,
+      "rating": 5,
+      "comment": "Wholesome, nourishing, and super smooth.",
+      "author": "Phuong Uyen",
+      "date": "2026-12-08T10:15:00.000Z"
+    },
+    {
+      "id": 210,
+      "dishId": 42,
+      "rating": 5,
+      "comment": "Naturally sweet freshly pressed sugarcane juice with a bright calamansi twist!",
+      "author": "Quang Khai",
+      "date": "2026-12-10T10:15:00.000Z"
+    },
+    {
+      "id": 211,
+      "dishId": 42,
+      "rating": 5,
+      "comment": "The citrus kick makes it super refreshing and never cloying.",
+      "author": "Thao Nguyen",
+      "date": "2026-12-12T13:15:00.000Z"
+    },
+    {
+      "id": 212,
+      "dishId": 42,
+      "rating": 5,
+      "comment": "Ideal cool-down drink alongside spicy Banh Loc or fried sweet potato cakes.",
+      "author": "Tuan Anh",
+      "date": "2026-12-14T16:15:00.000Z"
+    },
+    {
+      "id": 213,
+      "dishId": 42,
+      "rating": 4,
+      "comment": "Crisp, frothy, and ice-cold.",
+      "author": "Bich Ngoc",
+      "date": "2026-12-16T19:15:00.000Z"
+    },
+    {
+      "id": 214,
+      "dishId": 42,
+      "rating": 5,
+      "comment": "Pure tropical refreshment in a glass.",
+      "author": "Duc Minh",
+      "date": "2026-12-18T10:15:00.000Z"
+    },
+    {
+      "id": 215,
+      "dishId": 43,
+      "rating": 5,
+      "comment": "100% freshly squeezed oranges—bright, tangy, and bursting with vitamin C.",
+      "author": "Khanh Van",
+      "date": "2026-12-20T10:15:00.000Z"
+    },
+    {
+      "id": 216,
+      "dishId": 43,
+      "rating": 5,
+      "comment": "Sweet and vibrant with fresh citrus pulp.",
+      "author": "Gia Lac",
+      "date": "2026-12-22T13:15:00.000Z"
+    },
+    {
+      "id": 217,
+      "dishId": 43,
+      "rating": 4,
+      "comment": "Pairs great with savory baked Banh Can.",
+      "author": "Hoang Oanh",
+      "date": "2026-12-24T16:15:00.000Z"
+    },
+    {
+      "id": 218,
+      "dishId": 43,
+      "rating": 5,
+      "comment": "Chilled and naturally sweet with no added syrup needed.",
+      "author": "Tan Tai",
+      "date": "2026-12-26T19:15:00.000Z"
+    },
+    {
+      "id": 219,
+      "dishId": 43,
+      "rating": 5,
+      "comment": "Clean, zesty, and energizing.",
+      "author": "My Linh",
+      "date": "2026-12-28T10:15:00.000Z"
+    }
+  ],
+  "promotions": [
+    {
+      "id": 0,
+      "name": "Weekend Traditional Cake Combo",
+      "image": "images/buffet.png",
+      "label": "New",
+      "price": "5.99",
+      "featured": true,
+      "description": "Enjoy the finest assortment of Vietnamese cakes including Banh Mi, Banh Xeo, Banh Cuon, Banh Beo, and classic sweet treats with complimentary herbal tea."
+    }
+  ],
+  "leaders": [
+    {
+      "id": 0,
+      "name": "Nguyen Minh Quan",
+      "image": "images/Nguyen-Minh-Quan.png",
+      "designation": "Chief Culinary Officer",
+      "abbr": "CCO",
+      "featured": false,
+      "description": "Our founder and CCO, Minh Quan, grew up learning traditional pastry techniques from his grandmother in Hue. Dedicated to preserving authentic Vietnamese heritage, he leads our culinary vision by bringing timeless regional cakes—from Northern Banh Com to Southern Banh Xeo—to modern diners around the world."
+    },
+    {
+      "id": 1,
+      "name": "Tran Thao Vy",
+      "image": "images/Tran-Thao-Vy.png",
+      "designation": "Head of Ingredient Sourcing",
+      "abbr": "HIS",
+      "featured": false,
+      "description": "Raised among the lush rice paddies and coconut groves of the Mekong Delta, Thao Vy ensures every ingredient meets strict farm-to-table standards. From fragrant Hai Hau sticky rice to fresh Ben Tre coconut milk and organic pandan leaves, she guarantees purity and peak flavor in every batch."
+    },
+    {
+      "id": 2,
+      "name": "Le Hoang Phuc",
+      "image": "images/Le-Hoang-Phuc.png",
+      "designation": "Master Pastry Artisan",
+      "abbr": "MPA",
+      "featured": false,
+      "description": "With over 20 years of experience mastering steamed, fried, and baked Vietnamese delicacies, Chef Hoang Phuc oversees texture and flavor consistency across all 32 signature dishes. His obsession with crisp crusts, translucent tapioca wrappers, and balanced dipping sauces sets the benchmark for our kitchen."
+    },
+    {
+      "id": 3,
+      "name": "Pham Khanh Linh",
+      "image": "images/Pham-Khanh-Linh.png",
+      "designation": "Executive Tea & Beverage Curator",
+      "abbr": "ETC",
+      "featured": true,
+      "description": "A certified tea sommelier and Vietnamese coffee specialist, Khanh Linh designs every beverage pairing on our menu. Whether matching bold iced milk coffee with crispy Banh Mi or delicate West Lake lotus tea with Banh Phu The, she elevates each cake into a complete sensory experience."
+    }
+  ],
+  "feedback": [
+    {
+      "firstname": "fdas",
+      "lastname": "afds",
+      "telnum": "134113",
+      "email": "dafdads@daffas.dfdafd",
+      "agree": true,
+      "contactType": "Email",
+      "message": "afadsfds",
+      "date": "2017-12-04T09:41:49.890Z",
+      "id": 1
+    }
+  ]
+}
